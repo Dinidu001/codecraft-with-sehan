@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft with Sehan - Learn Programming from Scratch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>CodeCraft with Sehan 🚀</h1>
+            <p>Master programming from absolute zero. Professional roadmaps with clear explanations.</p>
+        </div>
+    </header>
+
+    <nav class="nav-tabs">
+        <button class="tab-btn active" onclick="openLanguage(event, 'home')">Home</button>
+        <button class="tab-btn" onclick="openLanguage(event, 'python')">Python 🐍</button>
+        <button class="tab-btn" onclick="openLanguage(event, 'java')">Java ☕</button>
+        <button class="tab-btn" onclick="openLanguage(event, 'c-lang')">C Language 💻</button>
+    </nav>
+
+    <main class="content-container">
+
+        <div id="home" class="tab-content active-content">
+            <section class="card">
+                <h2>Welcome to Modern Programming!</h2>
+                <p>Programming is the art of telling a computer what to do using languages it understands. Whether you want to build mobile apps, automate tasks, or develop Artificial Intelligence, everything starts right here.</p>
+                <p>Click on the tabs above to select a language and start your structured learning journey step-by-step from zero to professional level.</p>
+            </section>
+        </div>
+
+        <div id="python" class="tab-content">
+            <section class="card roadmap-header">
+                <h2>Python Professional Roadmap 🐍</h2>
+                <p>Python is powerful, versatile, and highly readable. Perfect for absolute beginners.</p>
+            </section>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 01</span>
+                <h3>Introduction & "Hello World"</h3>
+                <div class="code-wrapper">
+                    <pre><code>print("Hello, CodeCraft!")</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>print() :</strong> වරහන් ඇතුළේ දෙන ඕනෑම දෙයක් Screen එකේ පෙන්වන මූලික Command එකයි.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 02</span>
+                <h3>Variables & Data Types</h3>
+                <div class="code-wrapper">
+<pre><code>name = "Sehan"  # String (Text)
+age = 20         # Integer (Whole Number)
+gpa = 3.8        # Float (Decimal Number)
+is_student = True # Boolean (True/False)
+
+print(name)
+print(age)</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>name, age, gpa :</strong> දත්ත තබා ගන්නා පෙට්ටි (Variables) වේ.</li>
+                            <li>Python වල දත්ත වර්ගය (Data Type) මුලින්ම ලියන්න ඕනේ නැහැ, දාන අගය අනුව එය තනිවම තීරණය වේ.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 03</span>
+                <h3>Operators (Math & Logic)</h3>
+                <div class="code-wrapper">
+<pre><code>a = 10
+b = 3
+
+sum = a + b    # Addition
+is_greater = a > b  # Comparison
+
+print(sum)
+print(is_greater) # Prints True</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>+ , - , * , / :</strong> ගණිතමය වැඩ කිරීමට යොදාගනී.</li>
+                            <li><strong>&gt; , &lt; , == :</strong> අගයන් දෙකක් සංසන්දනය කර True හෝ False පිළිතුර ලබාදේ.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 04</span>
+                <h3>Control Flow (If-Else)</h3>
+                <div class="code-wrapper">
+<pre><code>marks = 75
+
+if marks >= 75:
+    print("A Pass")
+elif marks >= 65:
+    print("B Pass")
+else:
+    print("Fail")</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>if / elif / else :</strong> යම් කොන්දේසියක් සත්‍ය ද අසත්‍ය ද යන්න මත තීරණ ගැනීමට පාවිච්චි කරයි.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 05</span>
+                <h3>Loops (For Loop)</h3>
+                <div class="code-wrapper">
+<pre><code>for i in range(5):
+    print("Count:", i)</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>range(5) :</strong> 0 සිට 4 දක්වා (වාර 5ක්) අගයන් සාදයි. ලූප් එක වාර 5ක් රන් වේ.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 06</span>
+                <h3>Functions (Reusable Code)</h3>
+                <div class="code-wrapper">
+<pre><code>def greet(user_name):
+    return "Hello " + user_name
+
+message = greet("Sehan")
+print(message)</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>def :</strong> Function එකක් (නැවත නැවත පාවිච්චි කළ හැකි කෝඩ් කැබැල්ලක්) නිර්මාණය කිරීමට ලියයි.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="java" class="tab-content">
+            <section class="card roadmap-header">
+                <h2>Java Enterprise Architecture Roadmap ☕</h2>
+                <p>Java is strictly typed and robust. Everything runs inside Classes.</p>
+            </section>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 01</span>
+                <h3>Basic Structure</h3>
+                <div class="code-wrapper">
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello Sehan!");
+    }
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>public static void main :</strong> Java ප්‍රෝග්‍රෑම් එකක් ක්‍රියාත්මක වීමට පටන් ගන්නා ප්‍රධාන දොරටුව (Entry Point) මෙයයි.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 02</span>
+                <h3>Strict Data Types</h3>
+                <div class="code-wrapper">
+<pre><code>String name = "Sehan";
+int age = 22;
+double gpa = 3.9;
+boolean isPassed = true;</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>Python වගේ නෙවෙයි Java වලදී Variable එකක් හදද්දී අනිවාර්යයෙන්ම ඒක අයිති දත්ත වර්ගය (String, int) මුලින්ම ලිවිය යුතුය.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 03</span>
+                <h3>Operators</h3>
+                <div class="code-wrapper">
+<pre><code>int x = 10;
+int y = 5;
+int result = x * y;
+System.out.println(result);</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>ගුණ කිරීම සඳහා <code>*</code> ලකුණද, බෙදීම සඳහා <code>/</code> ලකුණද භාවිතා කරයි.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 04</span>
+                <h3>If-Else Conditions</h3>
+                <div class="code-wrapper">
+<pre><code>int score = 80;
+if (score >= 50) {
+    System.out.println("Pass");
+} else {
+    System.out.println("Fail");
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>Java වලදී කොන්දේසි ලිවීමේදී <code>if</code> එකට පසු වරහන් <code>()</code> භාවිතා කිරීම අනිවාර්ය වේ.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 05</span>
+                <h3>Loops (For Loop)</h3>
+                <div class="code-wrapper">
+<pre><code>for (int i = 1; i <= 3; i++) {
+    System.out.println("Count: " + i);
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><code>int i = 1</code> (ආරම්භය), <code>i &lt;= 3</code> (අවසාන කොන්දේසිය), <code>i++</code> (හැම වටයකදීම 1ක් එකතු කිරීම).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 06</span>
+                <h3>Methods (Functions)</h3>
+                <div class="code-wrapper">
+<pre><code>public class Main {
+    public static void sayHello() {
+        System.out.println("Hello from Method!");
+    }
+
+    public static void main(String[] args) {
+        sayHello(); // Calling the method
+    }
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>Java වලදී Functions හඳුන්වන්නේ **Methods** ලෙසයි. ඒවා සැමවිටම Class එකක් ඇතුළත ලිවිය යුතුය.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="c-lang" class="tab-content">
+            <section class="card roadmap-header">
+                <h2>C Programming Foundation 💻</h2>
+                <p>C is a powerful low-level foundation language. Highly efficient.</p>
+            </section>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 01</span>
+                <h3>Structure & Hello World</h3>
+                <div class="code-wrapper">
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello from C!");
+    return 0;
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>#include &lt;stdio.h&gt; :</strong> Screen එකට දේවල් පෙන්වන්න උදව් වෙන <code>printf</code> වැනි දෑ අඩංගු මූලික Library එක ඇතුළත් කිරීම.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 02</span>
+                <h3>Variables & Data Types</h3>
+                <div class="code-wrapper">
+<pre><code>int age = 20;
+float price = 10.5;
+char grade = 'A';</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>int :</strong> පූර්ණ සංඛ්‍යා, <strong>float :</strong> දශම සංඛ්‍යා, <strong>char :</strong> තනි අකුරක් (Single Quotes ඇතුළේ) තැන්පත් කිරීමට.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 03</span>
+                <h3>Operators</h3>
+                <div class="code-wrapper">
+<pre><code>int total = 15 + 25;
+int check = (total == 40); // Stores 1 (True)</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>C භාෂාවේ True/False කියා වෙනම වචන නැත. True සඳහා <code>1</code> ද False සඳහා <code>0</code> ද භාවිතා වේ.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 04</span>
+                <h3>If-Else Conditions</h3>
+                <div class="code-wrapper">
+<pre><code>int age = 16;
+if (age >= 18) {
+    printf("Adult");
+} else {
+    printf("Minor");
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>කොන්දේසිය සත්‍ය නම් <code>if</code> කොටසත්, අසත්‍ය නම් <code>else</code> කොටසත් වැඩ කරයි.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 05</span>
+                <h3>For Loop</h3>
+                <div class="code-wrapper">
+<pre><code>for(int i = 0; i < 3; i++) {
+    printf("%d\n", i);
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li><strong>%d :</strong> Integer අගයක් <code>printf</code> එකක් ඇතුළත පෙන්වීමට යොදාගන්නා විශේෂ සංකේතයකි (Placeholder).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card lesson">
+                <span class="badge">Lesson 06</span>
+                <h3>Functions in C</h3>
+                <div class="code-wrapper">
+<pre><code>int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int sum = add(10, 20);
+    printf("Sum is %d", sum);
+    return 0;
+}</code></pre>
+                    <div class="explanation-box">
+                        <h4>💡 කේතය වටහා ගනිමු:</h4>
+                        <ul>
+                            <li>C වලදී ඕනෑම අලුත් Function එකක් ප්‍රධාන <code>main()</code> function එකට ඉහළින් ලිවිය යුතුය.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Developed with ❤️ by <strong>M.K.D.Sehan</strong> | Educational Initiative 2026</p>
+    </footer>
+
+    <script>
+        function openLanguage(evt, langName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active-content");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(langName).classList.add("active-content");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>

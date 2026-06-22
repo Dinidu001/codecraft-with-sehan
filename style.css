@@ -1,0 +1,170 @@
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+/* Header UI */
+header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 4px solid #3b82f6;
+}
+
+.header-container h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.header-container p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+}
+
+/* Tabs Navigation */
+.nav-tabs {
+    display: flex;
+    justify-content: center;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    sticky: top;
+    z-index: 100;
+    padding: 0.5rem;
+    gap: 10px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+.tab-btn.active {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+/* Content Container */
+.content-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Tab Display Logic */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active-content {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+/* UI Cards */
+.card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.roadmap-header {
+    background: #eff6ff;
+    border-left: 6px solid #3b82f6;
+}
+
+.lesson {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    left: 20px;
+    background: #3b82f6;
+    color: white;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+/* Code & Explanation Structure */
+.code-wrapper {
+    margin-top: 1.5rem;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+pre {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 1.25rem;
+    font-family: 'Fira Code', Consolas, Monaco, monospace;
+    font-size: 0.95rem;
+    overflow-x: auto;
+}
+
+.explanation-box {
+    background: #fdfdfd;
+    border-top: 1px solid #e2e8f0;
+    padding: 1.25rem;
+}
+
+.explanation-box h4 {
+    color: #0f172a;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+.explanation-box ul {
+    list-style-type: none;
+}
+
+.explanation-box li {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #64748b;
+    margin-top: 4rem;
+    border-top: 1px solid #e2e8f0;
+    background: #ffffff;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
